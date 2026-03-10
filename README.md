@@ -74,6 +74,8 @@ Multiple supervised models were evaluated:
 ---
 
 ## 📂 Project Structure
+
+```
 CreditWise-Loan-Approval-System/
 │
 ├── data/
@@ -97,7 +99,7 @@ CreditWise-Loan-Approval-System/
 ├── app.py
 ├── requirements.txt
 └── README.md
-
+```
 
 ---
 
